@@ -1,0 +1,27 @@
+{
+  "name": "@flow/sdk",
+  "version": "1.0.0",
+  "description": "Flow SDK - Shared interfaces and types",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "postinstall": "npm run build"
+  },
+  "keywords": [
+    "sdk",
+    "typescript",
+    "interfaces"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist"
+  ]
+}
+
